@@ -41,18 +41,7 @@ Este projeto é um **web scraper** que coleta notícias da home do G1, incluindo
 
 ---
 
-## Como usar
-
-```python
-from scraper_g1 import coletar_noticias_home
-
-# Coletar até 10 notícias
-df = coletar_noticias_home(max_n=10)
-
-# Salvar em CSV
-df.to_csv("noticias_g1.csv", index=False, encoding="utf-8-sig")
-```
-
 ## Licença
 
 Projeto para fins educativos.
+
